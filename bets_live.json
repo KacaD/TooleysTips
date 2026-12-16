@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
- "updated": "15:09:06",
- "count": 12,
+ "updated": "15:19:01",
+ "count": 13,
  "bets": [
   {
    "market": "place",
@@ -110,6 +110,15 @@
    "placed_at": "15:09:04",
    "price": 5.45,
    "secs_to_off": 57.0
+  },
+  {
+   "market": "place",
+   "time": "15:20",
+   "course": "Newbury",
+   "horse": "Fohlly",
+   "placed_at": "15:19:01",
+   "price": 7.8,
+   "secs_to_off": 60.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
