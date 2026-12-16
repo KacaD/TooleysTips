@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
- "updated": "14:34:02",
- "count": 10,
+ "updated": "14:44:07",
+ "count": 11,
  "bets": [
   {
    "market": "place",
@@ -92,6 +92,15 @@
    "placed_at": "14:34:01",
    "price": 3.42,
    "secs_to_off": 59.0
+  },
+  {
+   "market": "place",
+   "time": "14:45",
+   "course": "Newbury",
+   "horse": "Captain Bellamy",
+   "placed_at": "14:44:04",
+   "price": 5.25,
+   "secs_to_off": 56.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
