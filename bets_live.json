@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
- "updated": "18:14:01",
- "count": 21,
+ "updated": "18:44:02",
+ "count": 22,
  "bets": [
   {
    "market": "place",
@@ -190,6 +190,15 @@
    "horse": "Lion's Pride",
    "placed_at": "18:14:00",
    "price": 1.94,
+   "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "18:45",
+   "course": "Kempton (AW)",
+   "horse": "Tex",
+   "placed_at": "18:44:00",
+   "price": 2.37,
    "secs_to_off": 60.0
   }
  ],
