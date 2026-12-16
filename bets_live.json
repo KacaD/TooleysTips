@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
- "updated": "16:14:01",
- "count": 16,
+ "updated": "16:39:02",
+ "count": 17,
  "bets": [
   {
    "market": "place",
@@ -146,6 +146,15 @@
    "placed_at": "16:14:01",
    "price": 3.02,
    "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "16:40",
+   "course": "Southwell (AW)",
+   "horse": "Ridger",
+   "placed_at": "16:39:00",
+   "price": 3.07,
+   "secs_to_off": 59.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
