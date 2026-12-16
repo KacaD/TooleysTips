@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
- "updated": "18:44:02",
- "count": 22,
+ "updated": "19:14:01",
+ "count": 23,
  "bets": [
   {
    "market": "place",
@@ -199,6 +199,15 @@
    "horse": "Tex",
    "placed_at": "18:44:00",
    "price": 2.37,
+   "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "19:15",
+   "course": "Kempton (AW)",
+   "horse": "Sea Founder",
+   "placed_at": "19:14:00",
+   "price": 4.95,
    "secs_to_off": 60.0
   }
  ],
