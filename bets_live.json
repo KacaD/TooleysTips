@@ -1,7 +1,7 @@
 {
  "date": "2026-12-16",
- "updated": "12:44:06",
- "count": 3,
+ "updated": "12:59:06",
+ "count": 4,
  "bets": [
   {
    "market": "place",
@@ -28,6 +28,15 @@
    "horse": "Watery Borren",
    "placed_at": "12:44:04",
    "price": 1.61,
+   "secs_to_off": 56.0
+  },
+  {
+   "market": "place",
+   "time": "13:00",
+   "course": "Newbury",
+   "horse": "Klimt Madrik",
+   "placed_at": "12:59:04",
+   "price": 2.77,
    "secs_to_off": 56.0
   }
  ],
