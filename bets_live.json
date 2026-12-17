@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
- "updated": "18:59:01",
- "count": 29,
+ "updated": "19:29:02",
+ "count": 30,
  "bets": [
   {
    "market": "place",
@@ -262,6 +262,15 @@
    "horse": "Head For Freedom",
    "placed_at": "18:59:00",
    "price": 1.65,
+   "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "19:30",
+   "course": "Chelmsford (AW)",
+   "horse": "Alondra",
+   "placed_at": "19:29:00",
+   "price": 11.99,
    "secs_to_off": 60.0
   }
  ],
