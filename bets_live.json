@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
- "updated": "13:03:12",
- "count": 9,
+ "updated": "13:14:07",
+ "count": 10,
  "bets": [
   {
    "market": "place",
@@ -83,6 +83,15 @@
    "placed_at": "13:03:07",
    "price": 2.67,
    "secs_to_off": 55.0
+  },
+  {
+   "market": "place",
+   "time": "13:15",
+   "course": "Exeter",
+   "horse": "Quickkick",
+   "placed_at": "13:14:04",
+   "price": 1.67,
+   "secs_to_off": 57.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
