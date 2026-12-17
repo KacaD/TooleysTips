@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
- "updated": "17:59:01",
- "count": 27,
+ "updated": "18:29:01",
+ "count": 28,
  "bets": [
   {
    "market": "place",
@@ -244,6 +244,15 @@
    "horse": "Ezz Al Leith",
    "placed_at": "17:59:00",
    "price": 1.68,
+   "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "18:30",
+   "course": "Chelmsford (AW)",
+   "horse": "Commander Of Life",
+   "placed_at": "18:29:00",
+   "price": 5.25,
    "secs_to_off": 60.0
   }
  ],
