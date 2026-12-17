@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
- "updated": "17:29:02",
- "count": 26,
+ "updated": "17:59:01",
+ "count": 27,
  "bets": [
   {
    "market": "place",
@@ -235,6 +235,15 @@
    "horse": "Shiyam",
    "placed_at": "17:29:00",
    "price": 1.93,
+   "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "18:00",
+   "course": "Chelmsford (AW)",
+   "horse": "Ezz Al Leith",
+   "placed_at": "17:59:00",
+   "price": 1.68,
    "secs_to_off": 60.0
   }
  ],
