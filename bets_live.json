@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
- "updated": "12:09:01",
- "count": 4,
+ "updated": "12:20:11",
+ "count": 5,
  "bets": [
   {
    "market": "place",
@@ -38,6 +38,15 @@
    "placed_at": "12:09:01",
    "price": 2.21,
    "secs_to_off": 59.0
+  },
+  {
+   "market": "place",
+   "time": "12:21",
+   "course": "Ffos Las",
+   "horse": "Five Quarters",
+   "placed_at": "12:20:07",
+   "price": 4.95,
+   "secs_to_off": 54.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
