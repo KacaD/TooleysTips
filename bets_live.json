@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
- "updated": "19:59:01",
- "count": 31,
+ "updated": "20:29:01",
+ "count": 32,
  "bets": [
   {
    "market": "place",
@@ -281,6 +281,15 @@
    "placed_at": "19:59:00",
    "price": 3.12,
    "secs_to_off": 59.0
+  },
+  {
+   "market": "place",
+   "time": "20:30",
+   "course": "Chelmsford (AW)",
+   "horse": "Exotic Baby",
+   "placed_at": "20:29:00",
+   "price": 3.02,
+   "secs_to_off": 60.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
