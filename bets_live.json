@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
- "updated": "13:14:07",
- "count": 10,
+ "updated": "13:20:02",
+ "count": 11,
  "bets": [
   {
    "market": "place",
@@ -92,6 +92,15 @@
    "placed_at": "13:14:04",
    "price": 1.67,
    "secs_to_off": 57.0
+  },
+  {
+   "market": "place",
+   "time": "13:21",
+   "course": "Ffos Las",
+   "horse": "Merry Away",
+   "placed_at": "13:20:01",
+   "price": 2.29,
+   "secs_to_off": 59.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
