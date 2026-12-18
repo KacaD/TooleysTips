@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "updated": "16:39:01",
- "count": 19,
+ "updated": "17:09:02",
+ "count": 20,
  "bets": [
   {
    "market": "place",
@@ -173,6 +173,15 @@
    "placed_at": "16:39:01",
    "price": 3.87,
    "secs_to_off": 59.0
+  },
+  {
+   "market": "place",
+   "time": "17:10",
+   "course": "Southwell (AW)",
+   "horse": "Hello Friend",
+   "placed_at": "17:09:01",
+   "price": 3.22,
+   "secs_to_off": 60.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
