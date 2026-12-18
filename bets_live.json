@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "updated": "12:44:01",
- "count": 4,
+ "updated": "13:04:07",
+ "count": 5,
  "bets": [
   {
    "market": "place",
@@ -38,6 +38,15 @@
    "placed_at": "12:44:00",
    "price": 31.94,
    "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "13:05",
+   "course": "Uttoxeter",
+   "horse": "Fanny Moon",
+   "placed_at": "13:04:06",
+   "price": 30.98,
+   "secs_to_off": 55.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
