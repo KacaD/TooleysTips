@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "updated": "15:14:02",
- "count": 13,
+ "updated": "15:19:02",
+ "count": 14,
  "bets": [
   {
    "market": "place",
@@ -119,6 +119,15 @@
    "placed_at": "15:14:01",
    "price": 3.02,
    "secs_to_off": 59.0
+  },
+  {
+   "market": "place",
+   "time": "15:20",
+   "course": "Newcastle (AW)",
+   "horse": "Saahir",
+   "placed_at": "15:19:01",
+   "price": 3.42,
+   "secs_to_off": 58.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
