@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "updated": "18:59:01",
- "count": 25,
+ "updated": "19:29:02",
+ "count": 26,
  "bets": [
   {
    "market": "place",
@@ -226,6 +226,15 @@
    "horse": "Dragonflame",
    "placed_at": "18:58:59",
    "price": 5.15,
+   "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "19:30",
+   "course": "Newcastle (AW)",
+   "horse": "Beaumadier",
+   "placed_at": "19:28:59",
+   "price": 15.75,
    "secs_to_off": 60.0
   }
  ],
