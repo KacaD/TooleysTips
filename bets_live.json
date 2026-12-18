@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "updated": "17:59:01",
- "count": 23,
+ "updated": "18:29:01",
+ "count": 24,
  "bets": [
   {
    "market": "place",
@@ -208,6 +208,15 @@
    "horse": "Anthropologist",
    "placed_at": "17:58:59",
    "price": 11.25,
+   "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "18:30",
+   "course": "Newcastle (AW)",
+   "horse": "Barleybrown",
+   "placed_at": "18:28:59",
+   "price": 3.95,
    "secs_to_off": 60.0
   }
  ],
