@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "updated": "12:34:01",
- "count": 3,
+ "updated": "12:44:01",
+ "count": 4,
  "bets": [
   {
    "market": "place",
@@ -28,6 +28,15 @@
    "horse": "Lavida Adiva",
    "placed_at": "12:34:00",
    "price": 12.25,
+   "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "12:45",
+   "course": "Ascot",
+   "horse": "Loup De Maulde",
+   "placed_at": "12:44:00",
+   "price": 31.94,
    "secs_to_off": 60.0
   }
  ],
