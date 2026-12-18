@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "updated": "15:29:02",
- "count": 15,
+ "updated": "15:39:06",
+ "count": 16,
  "bets": [
   {
    "market": "place",
@@ -137,6 +137,15 @@
    "placed_at": "15:29:01",
    "price": 4.85,
    "secs_to_off": 58.0
+  },
+  {
+   "market": "place",
+   "time": "15:40",
+   "course": "Southwell (AW)",
+   "horse": "Orfilia",
+   "placed_at": "15:39:01",
+   "price": 8.3,
+   "secs_to_off": 59.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
