@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "updated": "15:39:06",
- "count": 16,
+ "updated": "16:09:06",
+ "count": 17,
  "bets": [
   {
    "market": "place",
@@ -145,6 +145,15 @@
    "horse": "Orfilia",
    "placed_at": "15:39:01",
    "price": 8.3,
+   "secs_to_off": 59.0
+  },
+  {
+   "market": "place",
+   "time": "16:10",
+   "course": "Southwell (AW)",
+   "horse": "Spell Catcher",
+   "placed_at": "16:09:01",
+   "price": 10.25,
    "secs_to_off": 59.0
   }
  ],
