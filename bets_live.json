@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "updated": "11:34:06",
- "count": 1,
+ "updated": "12:04:11",
+ "count": 2,
  "bets": [
   {
    "market": "place",
@@ -11,6 +11,15 @@
    "placed_at": "11:34:03",
    "price": 2.11,
    "secs_to_off": 56.0
+  },
+  {
+   "market": "place",
+   "time": "12:05",
+   "course": "Uttoxeter",
+   "horse": "Red One",
+   "placed_at": "12:04:06",
+   "price": 6.3,
+   "secs_to_off": 54.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
