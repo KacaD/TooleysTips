@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "updated": "13:38:01",
- "count": 11,
+ "updated": "13:59:07",
+ "count": 12,
  "bets": [
   {
    "market": "place",
@@ -100,6 +100,15 @@
    "horse": "Arkenforce",
    "placed_at": "13:38:01",
    "price": 3.4,
+   "secs_to_off": 58.0
+  },
+  {
+   "market": "place",
+   "time": "14:00",
+   "course": "Haydock",
+   "horse": "Boombox",
+   "placed_at": "13:59:04",
+   "price": 3.9,
    "secs_to_off": 58.0
   }
  ],
