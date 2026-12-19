@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "updated": "17:29:01",
- "count": 29,
+ "updated": "17:44:06",
+ "count": 30,
  "bets": [
   {
    "market": "place",
@@ -263,6 +263,15 @@
    "placed_at": "17:28:59",
    "price": 7.9,
    "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "17:45",
+   "course": "Newcastle (AW)",
+   "horse": "Chapman's Peak",
+   "placed_at": "17:44:02",
+   "price": 6.9,
+   "secs_to_off": 57.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
