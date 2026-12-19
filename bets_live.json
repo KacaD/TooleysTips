@@ -1,7 +1,17 @@
 {
  "date": "2026-12-19",
- "updated": "10:00:02",
- "count": 0,
- "bets": [],
+ "updated": "11:39:11",
+ "count": 1,
+ "bets": [
+  {
+   "market": "place",
+   "time": "11:40",
+   "course": "Haydock",
+   "horse": "Double Oban",
+   "placed_at": "11:39:07",
+   "price": 4.25,
+   "secs_to_off": 54.0
+  }
+ ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
 }
