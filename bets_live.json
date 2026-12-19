@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "updated": "15:54:02",
- "count": 26,
+ "updated": "16:44:01",
+ "count": 27,
  "bets": [
   {
    "market": "place",
@@ -236,6 +236,15 @@
    "placed_at": "15:54:01",
    "price": 3.02,
    "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "16:45",
+   "course": "Newcastle (AW)",
+   "horse": "Fully Stocked",
+   "placed_at": "16:44:01",
+   "price": 1.96,
+   "secs_to_off": 59.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
