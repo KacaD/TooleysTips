@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "updated": "17:59:01",
- "count": 31,
+ "updated": "18:44:02",
+ "count": 32,
  "bets": [
   {
    "market": "place",
@@ -280,6 +280,15 @@
    "horse": "Cuban Fiesta",
    "placed_at": "17:58:59",
    "price": 7.3,
+   "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "18:45",
+   "course": "Newcastle (AW)",
+   "horse": "Woolridge",
+   "placed_at": "18:43:59",
+   "price": 5.75,
    "secs_to_off": 60.0
   }
  ],
