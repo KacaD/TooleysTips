@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "updated": "14:02:02",
- "count": 13,
+ "updated": "14:08:02",
+ "count": 14,
  "bets": [
   {
    "market": "place",
@@ -119,6 +119,15 @@
    "placed_at": "14:02:01",
    "price": 2.6,
    "secs_to_off": 59.0
+  },
+  {
+   "market": "place",
+   "time": "14:09",
+   "course": "Wolverhampton (AW)",
+   "horse": "Diablesa",
+   "placed_at": "14:08:01",
+   "price": 6.5,
+   "secs_to_off": 58.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
