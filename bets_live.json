@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "updated": "18:44:02",
- "count": 32,
+ "updated": "19:14:01",
+ "count": 33,
  "bets": [
   {
    "market": "place",
@@ -289,6 +289,15 @@
    "horse": "Woolridge",
    "placed_at": "18:43:59",
    "price": 5.75,
+   "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "19:15",
+   "course": "Newcastle (AW)",
+   "horse": "Uncle Sam",
+   "placed_at": "19:13:59",
+   "price": 3.02,
    "secs_to_off": 60.0
   }
  ],
