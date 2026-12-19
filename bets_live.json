@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "updated": "12:24:02",
- "count": 4,
+ "updated": "12:34:06",
+ "count": 5,
  "bets": [
   {
    "market": "place",
@@ -38,6 +38,15 @@
    "placed_at": "12:24:01",
    "price": 4.55,
    "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "12:35",
+   "course": "Ascot",
+   "horse": "Typhoon Warrior",
+   "placed_at": "12:34:04",
+   "price": 3.07,
+   "secs_to_off": 56.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
