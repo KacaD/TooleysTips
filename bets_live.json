@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "updated": "15:09:06",
- "count": 21,
+ "updated": "15:14:01",
+ "count": 22,
  "bets": [
   {
    "market": "place",
@@ -191,6 +191,15 @@
    "placed_at": "15:09:04",
    "price": 4.05,
    "secs_to_off": 57.0
+  },
+  {
+   "market": "place",
+   "time": "15:15",
+   "course": "Haydock",
+   "horse": "Anglers Crag",
+   "placed_at": "15:14:01",
+   "price": 5.85,
+   "secs_to_off": 60.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
