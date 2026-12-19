@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "updated": "11:49:02",
- "count": 2,
+ "updated": "12:14:02",
+ "count": 3,
  "bets": [
   {
    "market": "place",
@@ -20,6 +20,15 @@
    "placed_at": "11:49:01",
    "price": 3.22,
    "secs_to_off": 58.0
+  },
+  {
+   "market": "place",
+   "time": "12:15",
+   "course": "Haydock",
+   "horse": "Ubatuba",
+   "placed_at": "12:14:01",
+   "price": 2.37,
+   "secs_to_off": 59.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
