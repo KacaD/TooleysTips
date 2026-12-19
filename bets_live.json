@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "updated": "12:49:06",
- "count": 6,
+ "updated": "12:59:11",
+ "count": 7,
  "bets": [
   {
    "market": "place",
@@ -56,6 +56,15 @@
    "placed_at": "12:49:04",
    "price": 4.25,
    "secs_to_off": 57.0
+  },
+  {
+   "market": "place",
+   "time": "13:00",
+   "course": "Hereford",
+   "horse": "Doctor Midas",
+   "placed_at": "12:59:07",
+   "price": 4.35,
+   "secs_to_off": 54.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
