@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
- "updated": "14:44:06",
- "count": 12,
+ "updated": "15:02:07",
+ "count": 13,
  "bets": [
   {
    "market": "place",
@@ -109,6 +109,15 @@
    "horse": "The Folkes Tiara",
    "placed_at": "14:44:02",
    "price": 2.51,
+   "secs_to_off": 57.0
+  },
+  {
+   "market": "place",
+   "time": "15:03",
+   "course": "Lingfield (AW)",
+   "horse": "Caledonian",
+   "placed_at": "15:02:02",
+   "price": 9.5,
    "secs_to_off": 57.0
   }
  ],
