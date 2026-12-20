@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
- "updated": "15:14:02",
- "count": 14,
+ "updated": "15:32:02",
+ "count": 15,
  "bets": [
   {
    "market": "place",
@@ -127,6 +127,15 @@
    "horse": "Shengai Enki",
    "placed_at": "15:13:59",
    "price": 4.95,
+   "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "15:33",
+   "course": "Lingfield (AW)",
+   "horse": "Somkiyr",
+   "placed_at": "15:31:59",
+   "price": 10.75,
    "secs_to_off": 60.0
   }
  ],
