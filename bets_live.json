@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
- "updated": "12:19:11",
- "count": 2,
+ "updated": "12:29:06",
+ "count": 3,
  "bets": [
   {
    "market": "place",
@@ -20,6 +20,15 @@
    "placed_at": "12:19:07",
    "price": 2.99,
    "secs_to_off": 55.0
+  },
+  {
+   "market": "place",
+   "time": "12:30",
+   "course": "Taunton",
+   "horse": "Saint Canary Rock",
+   "placed_at": "12:29:04",
+   "price": 7.5,
+   "secs_to_off": 57.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
