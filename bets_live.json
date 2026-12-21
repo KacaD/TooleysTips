@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
- "updated": "13:49:02",
- "count": 10,
+ "updated": "13:59:07",
+ "count": 11,
  "bets": [
   {
    "market": "place",
@@ -92,6 +92,15 @@
    "placed_at": "13:49:01",
    "price": 6.9,
    "secs_to_off": 59.0
+  },
+  {
+   "market": "place",
+   "time": "14:00",
+   "course": "Taunton",
+   "horse": "Mach Ten",
+   "placed_at": "13:59:04",
+   "price": 5.8,
+   "secs_to_off": 57.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
