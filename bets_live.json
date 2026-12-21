@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
- "updated": "12:49:02",
- "count": 5,
+ "updated": "13:09:02",
+ "count": 6,
  "bets": [
   {
    "market": "place",
@@ -47,6 +47,15 @@
    "placed_at": "12:49:01",
    "price": 8.7,
    "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "13:10",
+   "course": "Musselburgh",
+   "horse": "Parish Star",
+   "placed_at": "13:09:01",
+   "price": 3.37,
+   "secs_to_off": 59.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
