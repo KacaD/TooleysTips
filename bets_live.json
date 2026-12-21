@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
- "updated": "12:29:06",
- "count": 3,
+ "updated": "12:39:06",
+ "count": 4,
  "bets": [
   {
    "market": "place",
@@ -28,6 +28,15 @@
    "horse": "Saint Canary Rock",
    "placed_at": "12:29:04",
    "price": 7.5,
+   "secs_to_off": 57.0
+  },
+  {
+   "market": "place",
+   "time": "12:40",
+   "course": "Musselburgh",
+   "horse": "Karma De Cotte",
+   "placed_at": "12:39:04",
+   "price": 3.47,
    "secs_to_off": 57.0
   }
  ],
