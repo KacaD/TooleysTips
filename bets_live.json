@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
- "updated": "16:59:02",
- "count": 12,
+ "updated": "17:29:02",
+ "count": 13,
  "bets": [
   {
    "market": "place",
@@ -110,6 +110,15 @@
    "placed_at": "16:59:01",
    "price": 2.37,
    "secs_to_off": 59.0
+  },
+  {
+   "market": "place",
+   "time": "17:30",
+   "course": "Wolverhampton (AW)",
+   "horse": "Samra Green",
+   "placed_at": "17:29:01",
+   "price": 2.28,
+   "secs_to_off": 58.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
