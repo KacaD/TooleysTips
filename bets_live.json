@@ -1,7 +1,17 @@
 {
  "date": "2026-12-22",
- "updated": "10:00:01",
- "count": 0,
- "bets": [],
+ "updated": "12:14:07",
+ "count": 1,
+ "bets": [
+  {
+   "market": "place",
+   "time": "12:15",
+   "course": "Sedgefield",
+   "horse": "Midday Rendezvous",
+   "placed_at": "12:14:02",
+   "price": 3.37,
+   "secs_to_off": 58.0
+  }
+ ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
 }
