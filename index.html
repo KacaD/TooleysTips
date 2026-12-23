@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Winsmore - Tuesday 22/12/2026</title>
+<title>Winsmore - No UK racing until Boxing Day</title>
 <style>
 :root{--bg:#0f1117;--surface:#1a1d27;--surface2:#22263a;--border:#2d3148;
   --text:#e2e8f0;--muted:#7c85a2;--accent:#6366f1;
@@ -1124,13 +1124,13 @@ margin:10px 0 4px;padding:4px 8px;background:var(--surface2);border-radius:4px;}
     <div class="page-title-block" style="width:100%;text-align:center;">
       <div class="page-title" style="text-align:center;width:100%;display:flex;flex-direction:column;align-items:center;">
         <div class="wm-header-container"><div class="wm-header-text">Win</div><div class="wm-animated-pound"><div class="wm-pound-symbol">£</div></div><div class="wm-header-text">more</div></div>
-        <span style="font-size:0.6em;color:#94a3b8;font-weight:400;letter-spacing:.03em;margin-top:2px;">Tuesday 22/12/2026</span>
-        <span class="desktop-only-note" style="font-size:0.7em;color:#cbd5e1;font-weight:400;margin-top:3px;font-style:italic;">Website best for mobile platforms</span>
+        <span style="font-size:0.6em;color:#94a3b8;font-weight:400;letter-spacing:.03em;margin-top:2px;">Wednesday 23/12/2026</span>
+        <span class="desktop-only-note" style="font-size:0.7em;color:#cbd5e1;font-weight:400;margin-top:3px;font-style:italic;">Website best for mobile platforms</span><div style="margin:14px auto 4px;max-width:760px;padding:14px 18px;border:1px solid #f59e0b;border-radius:10px;background:rgba(245,158,11,0.10);text-align:center;line-height:1.55;"><div style="font-size:1.05em;font-weight:700;color:#f59e0b;letter-spacing:.02em;">No UK racing 23&ndash;25 December</div><div style="font-size:0.9em;color:#e2e8f0;margin-top:6px;">Selections return on <strong>Boxing Day, Friday 26 December</strong>.</div><div style="font-size:0.85em;color:#cbd5e1;margin-top:8px;">The racecard below is <strong>Tuesday 22 December</strong> &mdash; those races have already been run. It is left up so the tabs and history stay available over Christmas.</div><div style="font-size:0.85em;color:#94a3b8;margin-top:8px;border-top:1px solid rgba(245,158,11,0.25);padding-top:8px;">Tuesday 22 December result: <strong>5/23</strong> winners, <strong>13/23</strong> placed, <strong style="color:#ef4444;">&minus;6.1 pts</strong></div></div>
       </div>
     </div>
     <div id="mob-news-wrap">
     
-    <div class="daily-strip"><div class="ds-msg-row" id="msgRow"><span class="ds-custom">Shortlist added, Clicking star once next to horses name adds it to the shortlist as an amber star, clicking twice adds/changes it to a green star.</span></div><div style="width:100%;font-weight:700;font-size:13px;color:#4ade80;margin-bottom:4px;">Live @ <a href="https://www.winsmore.co.uk" style="color:#4ade80;text-decoration:none;" target="_blank">www.winsmore.co.uk</a></div><div class="ds-shout-row"> <span class='ds-dot'>·</span> <span class="ds-back-win">Good backs day — +5.6 pts, 8 winners</span> <span class='ds-dot'>·</span> <span class="ds-back-place">Back bets yesterday: 11/28 placed &nbsp;Place P&amp;L <strong>-3.7 pts</strong> &nbsp;|&nbsp; Win P&amp;L +5.6 pts</span></div></div>
+    <div class="daily-strip"><div class="ds-msg-row" id="msgRow"><span class="ds-custom">Shortlist added, Clicking star once next to horses name adds it to the shortlist as an amber star, clicking twice adds/changes it to a green star.</span></div><div style="width:100%;font-weight:700;font-size:13px;color:#4ade80;margin-bottom:4px;">Live @ <a href="https://www.winsmore.co.uk" style="color:#4ade80;text-decoration:none;" target="_blank">www.winsmore.co.uk</a></div><div class="ds-shout-row"> <span class='ds-dot'>·</span> <span class="ds-back-place">No UK racing 23&ndash;25 December &mdash; selections return Boxing Day. Tuesday 22 Dec: 5/23 winners, 13/23 placed, -6.1 pts</span></div></div>
     
     </div>
   </div>
@@ -11347,8 +11347,8 @@ if (window.matchMedia('(min-width:769px)').matches) {
   var _totalRaces = 0;
   function refreshStamp(){
     var remaining = _totalRaces > 0 ? _totalRaces - _pastRaces : 0;
-    var l1 = _lastUpd ? 'Live prices ' + _lastUpd : 'Prices: morning';
-    var l2 = _totalRaces > 0
+    var l1 = 'Racing returns Boxing Day';
+    var l2 = false && _totalRaces > 0
       ? '<span class="los-l2"><span class="los-dot"> · </span>' + remaining + ' race' + (remaining !== 1 ? 's' : '') + ' remaining</span>'
       : '';
     ensureStamp().innerHTML = "<span class='los-l1'>" + l1 + "</span>" + l2;
@@ -11788,7 +11788,7 @@ if (window.matchMedia('(min-width:769px)').matches) {
       })
       .catch(function(){ pollHist(i + 1); });
   }
-  ensureStamp().innerHTML = "<span class='los-l1'>Prices: morning</span>";
+  ensureStamp().innerHTML = "<span class='los-l1'>Racing returns Boxing Day</span>";
   markPast();
   poll();
   pollHist();
