@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "updated": "12:29:08",
- "count": 8,
+ "updated": "12:31:06",
+ "count": 9,
  "bets": [
   {
    "market": "place",
@@ -74,6 +74,15 @@
    "placed_at": "12:29:08",
    "price": 2.02,
    "secs_to_off": 54.0
+  },
+  {
+   "market": "place",
+   "time": "12:32",
+   "course": "Fontwell",
+   "horse": "Steal The Moves",
+   "placed_at": "12:31:02",
+   "price": 2.59,
+   "secs_to_off": 58.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
