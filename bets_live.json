@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "updated": "13:34:07",
- "count": 20,
+ "updated": "13:39:07",
+ "count": 21,
  "bets": [
   {
    "market": "place",
@@ -182,6 +182,15 @@
    "placed_at": "13:34:05",
    "price": 2.93,
    "secs_to_off": 57.0
+  },
+  {
+   "market": "place",
+   "time": "13:40",
+   "course": "Aintree",
+   "horse": "Leaumec De Mee",
+   "placed_at": "13:39:05",
+   "price": 4.95,
+   "secs_to_off": 55.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
