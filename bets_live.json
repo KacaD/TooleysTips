@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "updated": "12:49:12",
- "count": 12,
+ "updated": "12:52:07",
+ "count": 13,
  "bets": [
   {
    "market": "place",
@@ -110,6 +110,15 @@
    "placed_at": "12:49:08",
    "price": 1.94,
    "secs_to_off": 53.0
+  },
+  {
+   "market": "place",
+   "time": "12:53",
+   "course": "Wincanton",
+   "horse": "Network Rgb",
+   "placed_at": "12:52:02",
+   "price": 5.45,
+   "secs_to_off": 58.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
