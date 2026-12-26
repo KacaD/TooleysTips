@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "updated": "14:49:07",
- "count": 37,
+ "updated": "14:51:07",
+ "count": 38,
  "bets": [
   {
    "market": "place",
@@ -335,6 +335,15 @@
    "placed_at": "14:49:02",
    "price": 2.17,
    "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "14:52",
+   "course": "Fontwell",
+   "horse": "Klassy Pearl",
+   "placed_at": "14:51:05",
+   "price": 5.55,
+   "secs_to_off": 56.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
