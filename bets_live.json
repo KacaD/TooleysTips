@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "updated": "13:27:02",
- "count": 19,
+ "updated": "13:34:07",
+ "count": 20,
  "bets": [
   {
    "market": "place",
@@ -173,6 +173,15 @@
    "placed_at": "13:27:02",
    "price": 4.05,
    "secs_to_off": 58.0
+  },
+  {
+   "market": "place",
+   "time": "13:35",
+   "course": "Wetherby",
+   "horse": "Handstands",
+   "placed_at": "13:34:05",
+   "price": 2.93,
+   "secs_to_off": 57.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
