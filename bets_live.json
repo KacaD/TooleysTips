@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "updated": "15:08:07",
- "count": 42,
+ "updated": "15:12:07",
+ "count": 43,
  "bets": [
   {
    "market": "place",
@@ -380,6 +380,15 @@
    "placed_at": "15:08:02",
    "price": 2.53,
    "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "15:13",
+   "course": "Wincanton",
+   "horse": "French Ship",
+   "placed_at": "15:12:02",
+   "price": 5.65,
+   "secs_to_off": 58.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
