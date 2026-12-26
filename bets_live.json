@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "updated": "15:06:07",
- "count": 41,
+ "updated": "15:08:07",
+ "count": 42,
  "bets": [
   {
    "market": "place",
@@ -370,6 +370,15 @@
    "horse": "Aguellid",
    "placed_at": "15:06:02",
    "price": 3.47,
+   "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "15:09",
+   "course": "Lingfield (AW)",
+   "horse": "Freddie's Star",
+   "placed_at": "15:08:02",
+   "price": 2.53,
    "secs_to_off": 60.0
   }
  ],
