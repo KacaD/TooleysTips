@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "updated": "14:02:02",
- "count": 27,
+ "updated": "14:09:07",
+ "count": 28,
  "bets": [
   {
    "market": "place",
@@ -245,6 +245,15 @@
    "placed_at": "14:02:02",
    "price": 1.37,
    "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "14:10",
+   "course": "Wetherby",
+   "horse": "Abbey Scope",
+   "placed_at": "14:09:05",
+   "price": 3.32,
+   "secs_to_off": 57.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
