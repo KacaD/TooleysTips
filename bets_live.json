@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "updated": "14:56:07",
- "count": 39,
+ "updated": "14:58:07",
+ "count": 40,
  "bets": [
   {
    "market": "place",
@@ -353,6 +353,15 @@
    "placed_at": "14:56:02",
    "price": 3.12,
    "secs_to_off": 58.0
+  },
+  {
+   "market": "place",
+   "time": "14:59",
+   "course": "Wolverhampton (AW)",
+   "horse": "Better Yet",
+   "placed_at": "14:58:02",
+   "price": 6.5,
+   "secs_to_off": 59.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
