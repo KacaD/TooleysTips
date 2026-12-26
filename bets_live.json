@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "updated": "11:59:02",
- "count": 5,
+ "updated": "12:19:11",
+ "count": 6,
  "bets": [
   {
    "market": "place",
@@ -47,6 +47,15 @@
    "placed_at": "11:59:02",
    "price": 4.55,
    "secs_to_off": 59.0
+  },
+  {
+   "market": "place",
+   "time": "12:20",
+   "course": "Lingfield (AW)",
+   "horse": "Girl From Havana",
+   "placed_at": "12:19:11",
+   "price": 3.27,
+   "secs_to_off": 49.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
