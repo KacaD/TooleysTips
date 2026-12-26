@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "updated": "12:19:11",
- "count": 6,
+ "updated": "12:26:06",
+ "count": 7,
  "bets": [
   {
    "market": "place",
@@ -56,6 +56,15 @@
    "placed_at": "12:19:11",
    "price": 3.27,
    "secs_to_off": 49.0
+  },
+  {
+   "market": "place",
+   "time": "12:27",
+   "course": "Wetherby",
+   "horse": "King Of Cong",
+   "placed_at": "12:26:05",
+   "price": 3.67,
+   "secs_to_off": 56.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
