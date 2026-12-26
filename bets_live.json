@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "updated": "11:51:12",
- "count": 3,
+ "updated": "11:56:12",
+ "count": 4,
  "bets": [
   {
    "market": "place",
@@ -29,6 +29,15 @@
    "placed_at": "11:51:11",
    "price": 2.07,
    "secs_to_off": 49.0
+  },
+  {
+   "market": "place",
+   "time": "11:57",
+   "course": "Fontwell",
+   "horse": "Ti'mamzel",
+   "placed_at": "11:56:11",
+   "price": 2.01,
+   "secs_to_off": 50.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
