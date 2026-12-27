@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "updated": "14:59:02",
+ "updated": "14:59:09",
  "count": 17,
  "bets": [
   {
@@ -153,8 +153,8 @@
    "course": "Wetherby",
    "horse": "Mooserwirt",
    "placed_at": "14:59:02",
-   "price": null,
-   "secs_to_off": null
+   "price": 2.53,
+   "secs_to_off": 58.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
