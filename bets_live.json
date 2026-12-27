@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
- "updated": "14:24:06",
- "count": 14,
+ "updated": "14:29:06",
+ "count": 15,
  "bets": [
   {
    "market": "place",
@@ -128,6 +128,15 @@
    "placed_at": "14:24:02",
    "price": 3.07,
    "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "14:30",
+   "course": "Wolverhampton (AW)",
+   "horse": "Collateral Damage",
+   "placed_at": "14:29:02",
+   "price": 1.49,
+   "secs_to_off": 58.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
