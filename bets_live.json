@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
- "updated": "12:34:07",
- "count": 4,
+ "updated": "12:41:07",
+ "count": 5,
  "bets": [
   {
    "market": "place",
@@ -37,6 +37,15 @@
    "horse": "Golden Dagger",
    "placed_at": "12:34:02",
    "price": 2.19,
+   "secs_to_off": 59.0
+  },
+  {
+   "market": "place",
+   "time": "12:42",
+   "course": "Wetherby",
+   "horse": "Silver Hill",
+   "placed_at": "12:41:02",
+   "price": 2.55,
    "secs_to_off": 59.0
   }
  ],
