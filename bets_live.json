@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
- "updated": "15:36:02",
- "count": 19,
+ "updated": "16:11:02",
+ "count": 20,
  "bets": [
   {
    "market": "place",
@@ -172,6 +172,15 @@
    "horse": "Rey De Vega",
    "placed_at": "15:36:02",
    "price": 1.78,
+   "secs_to_off": 59.0
+  },
+  {
+   "market": "place",
+   "time": "16:12",
+   "course": "Wolverhampton (AW)",
+   "horse": "Studious",
+   "placed_at": "16:11:00",
+   "price": 3.02,
    "secs_to_off": 59.0
   }
  ],
