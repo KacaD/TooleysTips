@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
- "updated": "13:09:02",
- "count": 8,
+ "updated": "13:16:06",
+ "count": 9,
  "bets": [
   {
    "market": "place",
@@ -74,6 +74,15 @@
    "placed_at": "13:09:02",
    "price": 5.75,
    "secs_to_off": 59.0
+  },
+  {
+   "market": "place",
+   "time": "13:17",
+   "course": "Catterick",
+   "horse": "L'Amandine",
+   "placed_at": "13:16:02",
+   "price": 1.17,
+   "secs_to_off": 60.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
