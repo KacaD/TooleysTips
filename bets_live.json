@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
- "updated": "14:26:02",
- "count": 17,
+ "updated": "14:39:02",
+ "count": 18,
  "bets": [
   {
    "market": "place",
@@ -155,6 +155,15 @@
    "placed_at": "14:26:02",
    "price": 8.0,
    "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "14:40",
+   "course": "Leicester",
+   "horse": "Teorie",
+   "placed_at": "14:39:02",
+   "price": 16.49,
+   "secs_to_off": 59.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
