@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "updated": "14:56:07",
- "count": 16,
+ "updated": "15:09:03",
+ "count": 17,
  "bets": [
   {
    "market": "place",
@@ -146,6 +146,15 @@
    "placed_at": "14:56:02",
    "price": 16.75,
    "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "15:10",
+   "course": "Doncaster",
+   "horse": "Ki Woo",
+   "placed_at": "15:09:02",
+   "price": 5.6,
+   "secs_to_off": 59.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
