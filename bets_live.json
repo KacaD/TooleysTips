@@ -1,7 +1,17 @@
 {
  "date": "2026-12-30",
- "updated": "10:00:03",
- "count": 0,
- "bets": [],
+ "updated": "12:14:08",
+ "count": 1,
+ "bets": [
+  {
+   "market": "place",
+   "time": "12:15",
+   "course": "Haydock",
+   "horse": "Clondaw Royale",
+   "placed_at": "12:14:04",
+   "price": 9.9,
+   "secs_to_off": 56.0
+  }
+ ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
 }
