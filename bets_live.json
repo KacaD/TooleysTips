@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "updated": "18:24:02",
- "count": 19,
+ "updated": "19:24:02",
+ "count": 20,
  "bets": [
   {
    "market": "place",
@@ -172,6 +172,15 @@
    "horse": "Paroda Diva",
    "placed_at": "18:24:00",
    "price": 9.5,
+   "secs_to_off": 59.0
+  },
+  {
+   "market": "place",
+   "time": "19:25",
+   "course": "Newcastle (AW)",
+   "horse": "Lord Abama",
+   "placed_at": "19:24:00",
+   "price": 3.12,
    "secs_to_off": 59.0
   }
  ],
