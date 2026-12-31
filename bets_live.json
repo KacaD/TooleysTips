@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
- "updated": "13:04:07",
- "count": 8,
+ "updated": "13:14:02",
+ "count": 9,
  "bets": [
   {
    "market": "place",
@@ -74,6 +74,15 @@
    "placed_at": "13:04:05",
    "price": 17.25,
    "secs_to_off": 57.0
+  },
+  {
+   "market": "place",
+   "time": "13:15",
+   "course": "Warwick",
+   "horse": "Thepassingcyclone",
+   "placed_at": "13:14:02",
+   "price": 8.7,
+   "secs_to_off": 60.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
