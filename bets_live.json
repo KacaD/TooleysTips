@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
- "updated": "15:09:02",
- "count": 16,
+ "updated": "15:39:02",
+ "count": 17,
  "bets": [
   {
    "market": "place",
@@ -146,6 +146,15 @@
    "placed_at": "15:09:02",
    "price": 3.97,
    "secs_to_off": 58.0
+  },
+  {
+   "market": "place",
+   "time": "15:40",
+   "course": "Lingfield (AW)",
+   "horse": "Upsomdowns",
+   "placed_at": "15:38:59",
+   "price": 3.87,
+   "secs_to_off": 60.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
