@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
- "updated": "13:49:07",
- "count": 12,
+ "updated": "14:04:02",
+ "count": 13,
  "bets": [
   {
    "market": "place",
@@ -110,6 +110,15 @@
    "placed_at": "13:49:06",
    "price": 5.15,
    "secs_to_off": 55.0
+  },
+  {
+   "market": "place",
+   "time": "14:05",
+   "course": "Exeter",
+   "horse": "Bredon Hill Dart",
+   "placed_at": "14:04:00",
+   "price": 7.1,
+   "secs_to_off": 60.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
