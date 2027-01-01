@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "updated": "13:43:04",
+ "updated": "13:43:16",
  "count": 11,
  "bets": [
   {
@@ -99,8 +99,8 @@
    "course": "Newcastle (AW)",
    "horse": "Rory's Gold",
    "placed_at": "13:43:03",
-   "price": null,
-   "secs_to_off": null
+   "price": 5.95,
+   "secs_to_off": 56.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
