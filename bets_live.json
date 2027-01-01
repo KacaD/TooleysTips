@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
- "updated": "14:59:07",
- "count": 20,
+ "updated": "15:14:07",
+ "count": 21,
  "bets": [
   {
    "market": "place",
@@ -182,6 +182,15 @@
    "placed_at": "14:59:03",
    "price": 3.17,
    "secs_to_off": 58.0
+  },
+  {
+   "market": "place",
+   "time": "15:15",
+   "course": "Exeter",
+   "horse": "Richmond Park",
+   "placed_at": "15:14:03",
+   "price": 10.25,
+   "secs_to_off": 56.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
