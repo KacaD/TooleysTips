@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
- "updated": "14:04:02",
- "count": 13,
+ "updated": "14:09:07",
+ "count": 14,
  "bets": [
   {
    "market": "place",
@@ -119,6 +119,15 @@
    "placed_at": "14:04:00",
    "price": 7.1,
    "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "14:10",
+   "course": "Musselburgh",
+   "horse": "Go West",
+   "placed_at": "14:09:03",
+   "price": 2.39,
+   "secs_to_off": 56.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
