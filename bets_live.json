@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
- "updated": "15:38:02",
- "count": 23,
+ "updated": "15:59:02",
+ "count": 24,
  "bets": [
   {
    "market": "place",
@@ -208,6 +208,15 @@
    "horse": "Aurora Majesty",
    "placed_at": "15:38:00",
    "price": 3.32,
+   "secs_to_off": 60.0
+  },
+  {
+   "market": "place",
+   "time": "16:00",
+   "course": "Newcastle (AW)",
+   "horse": "Poppeye",
+   "placed_at": "15:59:00",
+   "price": 3.67,
    "secs_to_off": 60.0
   }
  ],
