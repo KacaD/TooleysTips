@@ -1,7 +1,17 @@
 {
  "date": "2027-01-01",
- "updated": "10:00:01",
- "count": 0,
- "bets": [],
+ "updated": "11:44:07",
+ "count": 1,
+ "bets": [
+  {
+   "market": "place",
+   "time": "11:45",
+   "course": "Exeter",
+   "horse": "Korus",
+   "placed_at": "11:44:03",
+   "price": 9.3,
+   "secs_to_off": 56.0
+  }
+ ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
 }
