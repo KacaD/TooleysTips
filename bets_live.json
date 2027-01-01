@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
- "updated": "15:14:07",
- "count": 21,
+ "updated": "15:28:07",
+ "count": 22,
  "bets": [
   {
    "market": "place",
@@ -191,6 +191,15 @@
    "placed_at": "15:14:03",
    "price": 10.25,
    "secs_to_off": 56.0
+  },
+  {
+   "market": "place",
+   "time": "15:29",
+   "course": "Newcastle (AW)",
+   "horse": "Teardrops",
+   "placed_at": "15:28:03",
+   "price": 7.5,
+   "secs_to_off": 57.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
