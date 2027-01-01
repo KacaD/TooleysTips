@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
- "updated": "14:09:07",
- "count": 14,
+ "updated": "14:12:06",
+ "count": 15,
  "bets": [
   {
    "market": "place",
@@ -128,6 +128,15 @@
    "placed_at": "14:09:03",
    "price": 2.39,
    "secs_to_off": 56.0
+  },
+  {
+   "market": "place",
+   "time": "14:13",
+   "course": "Windsor",
+   "horse": "The Four Sixes",
+   "placed_at": "14:12:03",
+   "price": 7.5,
+   "secs_to_off": 57.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
