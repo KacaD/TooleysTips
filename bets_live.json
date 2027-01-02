@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
- "updated": "14:32:07",
- "count": 12,
+ "updated": "14:44:07",
+ "count": 13,
  "bets": [
   {
    "market": "place",
@@ -110,6 +110,15 @@
    "placed_at": "14:32:03",
    "price": 4.95,
    "secs_to_off": 59.0
+  },
+  {
+   "market": "place",
+   "time": "14:45",
+   "course": "Lingfield (AW)",
+   "horse": "Zooella",
+   "placed_at": "14:44:03",
+   "price": 4.75,
+   "secs_to_off": 57.0
   }
  ],
  "note": "Automated record of this system's own 1pt bets at Betfair SP, logged as they are placed. Not tips \u2014 a live trial, published for transparency. 18+ | Please gamble responsibly | BeGambleAware.org"
